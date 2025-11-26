@@ -1,0 +1,143 @@
+@media (max-width: 670px) {
+  nav {
+    background-image: url(../images/image-hero-mobile.jpg); /* Use mobile hero image if available */
+    height: 200px;
+    padding: 2rem 1rem 0;
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul {
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  main {
+    width: 90%;
+    margin: 0 auto;
+    top: -40px;
+  }
+
+  .mastercraft {
+    padding: 1.5rem 1rem;
+  }
+  .mastercraft img {
+    transform: translate(-50%, -70%);
+  }
+  .mastercraft h1 {
+    font-size: 1.5rem;
+  }
+  .mastercraft p {
+    font-size: 1rem;
+  }
+  .btn {
+    /* gap: 1rem; */
+  }
+  .btn button {
+    flex-basis: auto;
+  }
+  .mastercraft .btn button:nth-child(2) {
+    display: none;
+  }
+  .btn img {
+    position: static;
+    transform: none;
+    margin-top: 0.5rem;
+  }
+
+  .number-container {
+    padding: 1rem;
+    text-align: center;
+  }
+  .number {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .number p {
+    margin: 0;
+  }
+  .download-progress-container {
+    margin-top: 1rem;
+  }
+
+  .project-container {
+    padding: 1rem;
+  }
+  .project h2 {
+    font-size: 1.2rem;
+  }
+  .project p {
+    font-size: 0.9rem;
+  }
+
+  .bamboo,
+  .black-edition,
+  .mahogany {
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+  .bamboo div,
+  .black-edition div,
+  .mahogany div {
+    flex-direction: column;
+    text-align: left;
+    gap: 0.5rem;
+  }
+  .bamboo div:nth-child(3),
+  .black-edition div:nth-child(3),
+  .mahogany div:nth-child(3) {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .num {
+    font-size: 1rem;
+  }
+  button {
+    width: 40%;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .project-popup {
+    width: 90%;
+    left: 5%;
+    top: 10%;
+    padding: 1.5rem;
+  }
+  .project-popup h1 {
+    font-size: 1.5rem;
+  }
+  .pledge,
+  .bamboostand,
+  .blackedition,
+  .mahognyspecial {
+    padding: 1rem;
+  }
+  .radio-container {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .bamboostand div:first-child,
+  .blackedition div:first-child,
+  .mahognyspecial div:first-child {
+    flex-direction: column;
+    text-align: left;
+  }
+  .bamboostand span,
+  .blackedition span,
+  .mahognyspecial span {
+    margin-top: 0.5rem;
+  }
+
+  .txn-msg {
+    width: 80%;
+    left: -40%;
+    top: 20%;
+    padding: 1.5rem;
+  }
+  .txn-msg h1 {
+    font-size: 1.5rem;
+  }
+  .txn-msg p {
+    font-size: 0.9rem;
+  }
+}
